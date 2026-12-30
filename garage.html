@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Garage · Statify Gaming</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top"><a class="logo" href="index.html" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px"><img src="logo.png" alt="">Statify Gaming</a><nav><a href="highlights.html">Highlights</a><a href="garage.html" aria-current="page" style="text-decoration:underline;text-underline-offset:6px">Garage</a><a href="profile.html">Profile</a><a href="lookup.html">Lookup</a><a href="articles.html">Articles</a></nav><button id="theme" type="button" style="font:inherit;font-size:.75rem;line-height:1.2;background:none;color:inherit;border:1px solid var(--line);border-radius:999px;padding:3px 9px;cursor:pointer">Dark Mode</button></header>
+<section id="presets"><div class="wrap"><h2>Car Presets</h2><div class="grid">
+<div class="card"><div tabindex="0" aria-label="The Legend photos, swipe for the goal explosion and banner" style="display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:10px;margin-bottom:10px"><img src="legend.jpg" alt="The Legend: silver Fennec with a black hood stripe and gold wheels" style="flex:0 0 100%;min-width:0;aspect-ratio:5/4;object-fit:cover;scroll-snap-align:start"><img src="explosion.jpg" alt="Air Jordan goal explosion" style="flex:0 0 100%;min-width:0;aspect-ratio:5/4;object-fit:cover;scroll-snap-align:start"><img src="banner.webp" alt="Falcons player banner" style="flex:0 0 100%;min-width:0;aspect-ratio:5/4;object-fit:contain;scroll-snap-align:start"></div><h3>The Legend</h3><dl class="spec"><div><dt>Body</dt><dd>Fennec (Black)</dd></div><div><dt>Decal</dt><dd>Din Djarin</dd></div><div><dt>Wheels</dt><dd>Gold Cristiano</dd></div><div><dt>Antenna</dt><dd>Jordan Flag</dd></div><div><dt>Boost</dt><dd>Dev Boost</dd></div><div><dt>Goal Explosion</dt><dd>Air Jordan</dd></div><div><dt>Player Banner</dt><dd>Falcons</dd></div></dl></div>
+<div class="card"><img src="doomsday.jpg" alt="Doomsday preset: green Fennec" style="width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:10px;display:block;margin-bottom:10px"><h3>Doomsday</h3><dl class="spec"><div><dt>Body</dt><dd>Fennec (Black)</dd></div><div><dt>Decal</dt><dd>Bluster Bar</dd></div><div><dt>Wheels</dt><dd>Sonic Sub (Lime)</dd></div><div><dt>Boost</dt><dd>Dev Boost</dd></div><div><dt>Goal Explosion</dt><dd>Air Jordan</dd></div><div><dt>Player Banner</dt><dd>Falcons</dd></div></dl></div><div class="card"><img src="og.jpg" alt="OG preset: red and black Fennec with a Jordan flag" style="width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:10px;display:block;margin-bottom:10px"><h3>OG</h3><dl class="spec"><div><dt>Body</dt><dd>Fennec (Black)</dd></div><div><dt>Decal</dt><dd>Air Jordan “Infrared”</dd></div><div><dt>Wheels</dt><dd>BMW</dd></div><div><dt>Antenna</dt><dd>Jordan Flag</dd></div><div><dt>Boost</dt><dd>Jordan Joga Sinistro</dd></div><div><dt>Goal Explosion</dt><dd>Air Jordan</dd></div><div><dt>Player Banner</dt><dd>Nike Swoosh</dd></div></dl></div>
+</div></div></section>
+<section id="settings"><div class="wrap"><h2>Settings</h2><div class="grid"><div class="card"><h3>Camera</h3><dl class="spec"><div><dt>Camera Preset</dt><dd>Custom</dd></div><div><dt>Camera Shake</dt><dd>On</dd></div><div><dt>Ball Camera Mode</dt><dd>Toggle</dd></div><div><dt>Field of View</dt><dd>110°</dd></div><div><dt>Distance</dt><dd>260.00</dd></div><div><dt>Height</dt><dd>100.00</dd></div><div><dt>Angle</dt><dd>-5.00</dd></div><div><dt>Stiffness</dt><dd>0.50</dd></div><div><dt>Swivel Speed</dt><dd>5.10</dd></div><div><dt>Transition Speed</dt><dd>1.20</dd></div><div><dt>Demo Transition Time</dt><dd>0.00</dd></div><div><dt>Invert Swivel (Controller)</dt><dd>On</dd></div><div><dt>Preview Spawn Transition Time</dt><dd>0.25</dd></div><div><dt>Preview Spawn Changed Transition Time</dt><dd>0.10</dd></div><div><dt>Free Look Camera (Controller)</dt><dd>Off</dd></div><div><dt>Camera Free Look Smoothing (Controller)</dt><dd>On</dd></div></dl></div></div></div></section>
+<footer><div class="wrap">Statify Gaming · LkrLgnd824 · Fan-made player page · <a href="privacy.html">Privacy Policy</a></div></footer>
+<script>
+(function(){var r=document.documentElement,q=window.matchMedia('(prefers-color-scheme: dark)');
+try{var t=localStorage.getItem('theme');if(t)r.setAttribute('data-theme',t)}catch(e){}
+var b=document.getElementById('theme');if(!b)return;
+function dark(){var t=r.getAttribute('data-theme');return t?t==='dark':q.matches}
+function label(){b.textContent=dark()?'Light Mode':'Dark Mode'}
+b.addEventListener('click',function(){var n=dark()?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}label()});label()})();
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

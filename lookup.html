@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lookup · Statify Gaming</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Figtree:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top"><a class="logo" href="index.html" style="text-decoration:none;display:inline-flex;align-items:center;gap:8px"><img src="logo.png" alt="">Statify Gaming</a><nav><a href="highlights.html">Highlights</a><a href="garage.html">Garage</a><a href="profile.html">Profile</a><a href="lookup.html" aria-current="page" style="text-decoration:underline;text-underline-offset:6px">Lookup</a><a href="articles.html">Articles</a></nav><button id="theme" type="button" style="font:inherit;font-size:.75rem;line-height:1.2;background:none;color:inherit;border:1px solid var(--line);border-radius:999px;padding:3px 9px;cursor:pointer">Dark Mode</button></header>
+<section><div class="wrap center" style="max-width:420px"><h2>Look Up A Player</h2><p>See a player’s Rocket League stats on Rocket League Tracker.</p>
+<form id="lf" style="display:grid;gap:12px;text-align:left"><label for="plat">Platform</label><select id="plat" style="font:inherit;padding:12px"><option value="xbl">Xbox</option><option value="psn">PlayStation</option><option value="steam">Steam</option><option value="epic">Epic</option></select><label for="user">Username</label><input id="user" type="text" autocomplete="off" autocapitalize="off" style="font:inherit;padding:12px"><a id="go" class="btn" style="text-align:center" target="_blank" rel="noopener">Search</a><p id="msg" role="status" style="margin:0"></p></form></div></section>
+<script>
+(function(){
+var f=document.getElementById('lf'),g=document.getElementById('go'),u=document.getElementById('user'),p=document.getElementById('plat'),m=document.getElementById('msg');
+function upd(){var n=u.value.trim();m.textContent='';if(n)g.href='https://rocketleague.tracker.network/rocket-league/profile/'+p.value+'/'+encodeURIComponent(n)+'/overview';else g.removeAttribute('href')}
+u.addEventListener('input',upd);p.addEventListener('change',upd);
+g.addEventListener('click',function(){upd();if(!u.value.trim()){m.textContent='Type a username first.';u.focus()}});
+f.addEventListener('submit',function(e){e.preventDefault();g.click()});
+u.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();g.click()}});
+})();
+</script>
+
+<footer><div class="wrap">Statify Gaming · LkrLgnd824 · Fan-made player page · <a href="privacy.html">Privacy Policy</a></div></footer>
+<script>
+(function(){var r=document.documentElement,q=window.matchMedia('(prefers-color-scheme: dark)');
+try{var t=localStorage.getItem('theme');if(t)r.setAttribute('data-theme',t)}catch(e){}
+var b=document.getElementById('theme');if(!b)return;
+function dark(){var t=r.getAttribute('data-theme');return t?t==='dark':q.matches}
+function label(){b.textContent=dark()?'Light Mode':'Dark Mode'}
+b.addEventListener('click',function(){var n=dark()?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}label()});label()})();
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
